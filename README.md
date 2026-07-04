@@ -1,36 +1,95 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 💸 Quanto custa esse hábito?
 
-## Getting Started
+Uma ferramenta simples e visual para descobrir quanto seus pequenos hábitos custam ao longo do tempo.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🧠 Sobre o projeto
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Este projeto foi criado para transformar algo abstrato (gastos diários) em algo **visual, claro e impactante**.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+A ideia é simples:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+> Pequenos hábitos parecem inofensivos no dia a dia, mas acumulam grandes custos ao longo do tempo.
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 🚀 Demonstração
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Você insere:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Nome do hábito  
+- Custo por uso (R$)  
+- Quantas vezes por dia acontece  
 
-## Deploy on Vercel
+E o sistema mostra:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- 💸 Custo por dia  
+- 📅 Custo por mês  
+- 📆 Custo por ano  
+- 🧮 Custo em 5 anos  
+- ⚠️ Impacto emocional do gasto  
+- 📊 Visualização gráfica simples  
+- ⚡ Botão de exemplo rápido para testes instantâneos  
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 🎯 Objetivo
+
+Este projeto foi desenvolvido com foco em:
+
+- UX simples e direta  
+- Impacto visual e emocional  
+- Reatividade em tempo real  
+- Interface minimalista estilo SaaS  
+
+---
+
+## 🛠️ Tecnologias utilizadas
+
+- Next.js (App Router)
+- React
+- TypeScript
+- Tailwind CSS
+
+---
+
+## ✨ Diferenciais do projeto
+
+- Interface limpa e moderna
+- Cálculo em tempo real
+- Animação de valores (count-up)
+- Feedback emocional do impacto financeiro
+- Gráfico simples para visualização
+- Botão de exemplo para uso imediato
+
+---
+
+## 📸 Preview
+
+<img src="./public/gif-habit-calculator.gif" alt="preview do projeto">
+
+---
+
+## 💡 Aprendizados
+
+Este projeto reforça conceitos de:
+
+- Componentização em React
+- Manipulação de estado
+- UX focada em clareza e impacto
+- Cálculo e transformação de dados em UI
+- Boas práticas de estrutura no Next.js
+
+---
+
+## 📌 Status do projeto
+
+✔ MVP concluído  
+🚧 Melhorias futuras: gráficos avançados, múltiplos hábitos, histórico de gastos
+
+---
+
+## 👨‍💻 Autor
+
+Projeto desenvolvido para portfólio front-end com foco em UX, impacto visual e simplicidade.
